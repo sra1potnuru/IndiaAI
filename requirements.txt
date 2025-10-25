@@ -1,0 +1,5 @@
+streamlit 
+insightface 
+scikit-learn 
+pillow 
+numpy
